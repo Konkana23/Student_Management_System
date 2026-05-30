@@ -1,3 +1,4 @@
+#STUDENT MANAGEMENT SYSTEM
 #Function to connect python with mySQL
 import mysql.connector
 from tabulate import tabulate
